@@ -1,10 +1,5 @@
 # 静息态 fMRI 脑网络构建系统
 
-> 《生物医学影像技术》(12295002) 课程项目 · 汪子豪 24120741
-> 纯 Python 实现：DICOM 读取 → 预处理 → AAL3 脑网络构建 → 图论分析 → 可视化界面
-
----
-
 ## 1. 这是什么
 
 一套**不依赖 SPM / FSL / AFNI** 的 rs-fMRI 脑功能网络分析工具，用 Python 从零实现了
@@ -78,16 +73,7 @@ rsfmri_brainnet/
 │   ├── pipeline.py          # 流程编排、缓存、结果保存
 │   └── gui.py               # tkinter 图形界面
 ├── atlas/atlas/             # AAL3 图谱、课程 MNI 掩膜、MNI152 模板与 TPM
-├── data/                    # 输入数据（不随包分发）
-├── docs/                    # 文档与生成脚本
-│   ├── 开题报告_静息态fMRI脑网络构建.docx      # 开题报告（7 页）
-│   ├── 开题报告PPT_静息态fMRI脑网络构建.pptx   # 开题答辩 PPT（18 页，项目未开展：背景/路线/预期结果）
-│   ├── 项目总结报告_静息态fMRI脑网络构建.docx  # 结题报告（11 页，按课程格式）
-│   ├── 答辩PPT_静息态fMRI脑网络构建.pptx       # 结题答辩 PPT（17 页）
-│   ├── 项目数据与结果详解_静息态fMRI脑网络构建.docx  # 配套详解（15 页：数据组织/两组差异/处理步骤/术语/结果）
-│   ├── build_proposal.py / build_proposal_ppt.py / build_report.py / build_ppt.py
-│   ├── build_explain_doc.py            # 生成上面那份「数据与结果详解」
-│   └── docx_utils.py                     # 报告排版工具（字体/行距/页边距/页码）
+├── data/                    # 输入数据
 ├── outputs/                 # 全部输出
 ├── tools/                   # 开发期自检脚本（合成数据单元测试、配准/方向诊断等）
 ├── run_pipeline.py          # 命令行入口
